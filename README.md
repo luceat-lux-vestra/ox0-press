@@ -8,6 +8,7 @@ See [publication policy](PUBLICATION.md) and [contribution guidelines](CONTRIBUT
 
 - Keep book projects in this repository rather than creating a repository per title.
 - Start with a concise Rust guide for developers coming from C, C++, or Java. A separate practical Rust book can follow once design trade-offs and failure cases have been verified.
-- A free-to-read web edition and a paid print edition can coexist. The release timing, publisher, and manuscript and example licenses are still open.
+- Keep two publication routes open: a proposal to a technical publisher, or a free web edition with independently published print copies. If a publisher is selected, confirm whether a free web edition can coexist before signing. No platform, release timing, or license has been selected.
+- The public repository carries infrastructure and deliberately released samples only. Keep unreleased manuscript material outside this repository, including its branches and history.
 
 No draft or publication date is committed.
