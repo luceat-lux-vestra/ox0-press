@@ -1,4 +1,4 @@
-# Book Manuscripts
+# Ox0 Press
 
 Infrastructure and editorial policies for future technical books. No manuscript, chapter, or example has been released here yet.
 
